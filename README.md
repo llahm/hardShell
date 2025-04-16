@@ -8,3 +8,4 @@ A lightweight, modular C++17 command-line shell supporting built-in filesystem/e
 - **Execution:** `>` / `>>` output redirection, `<` input redirection, `;` and `&&` chaining, external process execution
 
 ## Build
+```bash
