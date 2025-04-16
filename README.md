@@ -9,3 +9,4 @@ A lightweight, modular C++17 command-line shell supporting built-in filesystem/e
 
 ## Build
 ```bash
+g++ -std=c++17 -O2 -Iinclude src/parser.cpp src/history.cpp src/builtins.cpp src/executor.cpp src/main.cpp -o hardShell
