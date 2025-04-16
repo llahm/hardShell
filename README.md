@@ -4,3 +4,4 @@ A lightweight, modular C++17 command-line shell supporting built-in filesystem/e
 
 ## Features
 - **Built-ins:** `cd`, `pwd`, `ls`, `mkdir`, `rmdir`, `touch`, `rm`, `cp`, `mv`, `cat`, `echo`, `env`, `export`, `unset`, `alias`, `unalias`, `history`, `which`, `clear`, `help`, `exit`
+- **Parsing:** single/double quotes, backslash escapes, `$VAR` / `%VAR%` expansion
