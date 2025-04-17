@@ -9,3 +9,4 @@ include_directories(include)
 add_executable(hardShell
     src/parser.cpp
     src/history.cpp
+    src/builtins.cpp
