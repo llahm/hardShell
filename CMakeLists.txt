@@ -13,3 +13,5 @@ add_executable(hardShell
     src/executor.cpp
     src/main.cpp
 )
+
+enable_testing()
