@@ -15,3 +15,4 @@ add_executable(hardShell
 )
 
 enable_testing()
+add_executable(test_parser tests/test_parser.cpp src/parser.cpp)
