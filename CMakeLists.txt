@@ -11,3 +11,4 @@ add_executable(hardShell
     src/history.cpp
     src/builtins.cpp
     src/executor.cpp
+    src/main.cpp
