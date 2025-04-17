@@ -12,3 +12,4 @@ add_executable(hardShell
     src/builtins.cpp
     src/executor.cpp
     src/main.cpp
+)
