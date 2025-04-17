@@ -17,3 +17,5 @@ add_executable(hardShell
 enable_testing()
 add_executable(test_parser tests/test_parser.cpp src/parser.cpp)
 add_test(NAME parser_tests COMMAND test_parser)
+
+add_executable(test_builtins tests/test_builtins.cpp src/builtins.cpp src/history.cpp src/parser.cpp)
