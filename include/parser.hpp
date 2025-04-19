@@ -21,3 +21,4 @@ struct Command {
 };
 
 std::vector<std::string> tokenize(const std::string& line);
+std::string expand_vars(
