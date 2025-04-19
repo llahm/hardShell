@@ -11,3 +11,5 @@ enum class ChainOp {
     Sequence,   // ;
     AndIf       // &&
 };
+
+struct Command {
