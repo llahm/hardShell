@@ -25,3 +25,4 @@ std::string expand_vars(
     const std::string& token,
     const std::unordered_map<std::string, std::string>& env);
 std::vector<Command> parse_line(
+    const std::string& line,
