@@ -7,3 +7,4 @@
 namespace hsh {
 
 enum class ChainOp {
+    None,
