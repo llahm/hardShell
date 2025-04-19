@@ -23,3 +23,4 @@ struct Command {
 std::vector<std::string> tokenize(const std::string& line);
 std::string expand_vars(
     const std::string& token,
+    const std::unordered_map<std::string, std::string>& env);
