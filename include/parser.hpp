@@ -5,3 +5,5 @@
 #include <vector>
 
 namespace hsh {
+
+enum class ChainOp {
