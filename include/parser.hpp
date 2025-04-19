@@ -18,3 +18,4 @@ struct Command {
     std::string output_file;
     bool append_output = false;
     ChainOp next_op = ChainOp::None;
+};
