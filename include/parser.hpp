@@ -19,3 +19,5 @@ struct Command {
     bool append_output = false;
     ChainOp next_op = ChainOp::None;
 };
+
+std::vector<std::string> tokenize(const std::string& line);
