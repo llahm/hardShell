@@ -2,3 +2,4 @@
 
 #include <cctype>
 #include <cstdlib>
+#include <stdexcept>
