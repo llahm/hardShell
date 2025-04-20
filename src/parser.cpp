@@ -17,3 +17,4 @@ std::vector<std::string> tokenize(const std::string& line) {
         if (has_token) {
             tokens.push_back(current);
             current.clear();
+            has_token = false;
