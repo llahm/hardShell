@@ -19,3 +19,4 @@ std::vector<std::string> tokenize(const std::string& line) {
             current.clear();
             has_token = false;
         }
+    };
