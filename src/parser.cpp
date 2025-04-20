@@ -14,3 +14,4 @@ std::vector<std::string> tokenize(const std::string& line) {
     bool has_token = false;
 
     auto flush = [&]() {
+        if (has_token) {
