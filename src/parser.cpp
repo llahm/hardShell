@@ -8,3 +8,4 @@ namespace hsh {
 
 std::vector<std::string> tokenize(const std::string& line) {
     std::vector<std::string> tokens;
+    std::string current;
