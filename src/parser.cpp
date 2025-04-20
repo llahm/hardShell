@@ -11,3 +11,4 @@ std::vector<std::string> tokenize(const std::string& line) {
     std::string current;
     bool in_single = false;
     bool in_double = false;
+    bool has_token = false;
