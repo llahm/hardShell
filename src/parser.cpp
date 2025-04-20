@@ -18,3 +18,4 @@ std::vector<std::string> tokenize(const std::string& line) {
             tokens.push_back(current);
             current.clear();
             has_token = false;
+        }
