@@ -16,3 +16,4 @@ std::vector<std::string> tokenize(const std::string& line) {
     auto flush = [&]() {
         if (has_token) {
             tokens.push_back(current);
+            current.clear();
