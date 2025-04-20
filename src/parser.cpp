@@ -20,3 +20,5 @@ std::vector<std::string> tokenize(const std::string& line) {
             has_token = false;
         }
     };
+
+    for (std::size_t i = 0; i < line.size(); ++i) {
