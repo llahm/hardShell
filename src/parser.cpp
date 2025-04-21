@@ -27,3 +27,4 @@ std::vector<std::string> tokenize(const std::string& line) {
         if (in_single) {
             if (ch == '\'') {
                 in_single = false;
+            } else {
