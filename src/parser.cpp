@@ -23,3 +23,5 @@ std::vector<std::string> tokenize(const std::string& line) {
 
     for (std::size_t i = 0; i < line.size(); ++i) {
         char ch = line[i];
+
+        if (in_single) {
