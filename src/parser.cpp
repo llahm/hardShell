@@ -25,3 +25,4 @@ std::vector<std::string> tokenize(const std::string& line) {
         char ch = line[i];
 
         if (in_single) {
+            if (ch == '\'') {
