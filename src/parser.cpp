@@ -41,3 +41,4 @@ std::vector<std::string> tokenize(const std::string& line) {
                 char nxt = line[i + 1];
                 if (nxt == '"' || nxt == '\\' || nxt == '$') {
                     current.push_back(nxt);
+                    ++i;
