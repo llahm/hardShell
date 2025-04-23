@@ -45,3 +45,4 @@ std::vector<std::string> tokenize(const std::string& line) {
                 } else {
                     current.push_back(ch);
                 }
+            } else {
