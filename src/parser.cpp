@@ -38,3 +38,4 @@ std::vector<std::string> tokenize(const std::string& line) {
             if (ch == '"') {
                 in_double = false;
             } else if (ch == '\\' && i + 1 < line.size()) {
+                char nxt = line[i + 1];
