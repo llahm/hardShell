@@ -37,3 +37,4 @@ std::vector<std::string> tokenize(const std::string& line) {
         if (in_double) {
             if (ch == '"') {
                 in_double = false;
+            } else if (ch == '\\' && i + 1 < line.size()) {
