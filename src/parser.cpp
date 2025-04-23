@@ -43,3 +43,4 @@ std::vector<std::string> tokenize(const std::string& line) {
                     current.push_back(nxt);
                     ++i;
                 } else {
+                    current.push_back(ch);
