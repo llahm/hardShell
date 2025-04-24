@@ -49,3 +49,4 @@ std::vector<std::string> tokenize(const std::string& line) {
                 current.push_back(ch);
             }
             has_token = true;
+            continue;
