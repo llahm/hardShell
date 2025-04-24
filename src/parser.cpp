@@ -54,3 +54,4 @@ std::vector<std::string> tokenize(const std::string& line) {
 
         if (std::isspace(static_cast<unsigned char>(ch))) {
             flush();
+            continue;
