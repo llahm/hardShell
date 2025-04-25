@@ -71,3 +71,4 @@ std::vector<std::string> tokenize(const std::string& line) {
 
         if (ch == '\\' && i + 1 < line.size()) {
             current.push_back(line[++i]);
+            has_token = true;
