@@ -67,3 +67,4 @@ std::vector<std::string> tokenize(const std::string& line) {
             in_double = true;
             has_token = true;
             continue;
+        }
