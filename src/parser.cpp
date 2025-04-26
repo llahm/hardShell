@@ -87,3 +87,4 @@ std::vector<std::string> tokenize(const std::string& line) {
                 tokens.emplace_back(">>");
                 ++i;
             } else {
+                tokens.emplace_back(">");
