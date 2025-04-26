@@ -83,3 +83,4 @@ std::vector<std::string> tokenize(const std::string& line) {
 
         if (ch == '>') {
             flush();
+            if (i + 1 < line.size() && line[i + 1] == '>') {
