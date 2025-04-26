@@ -78,3 +78,4 @@ std::vector<std::string> tokenize(const std::string& line) {
         if (ch == ';' || ch == '<') {
             flush();
             tokens.emplace_back(1, ch);
+            continue;
