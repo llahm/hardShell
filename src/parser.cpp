@@ -106,3 +106,5 @@ std::vector<std::string> tokenize(const std::string& line) {
     if (in_single || in_double) {
         throw std::runtime_error("Unterminated quote in command line");
     }
+
+    flush();
