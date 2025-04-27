@@ -96,3 +96,4 @@ std::vector<std::string> tokenize(const std::string& line) {
             flush();
             tokens.emplace_back("&&");
             ++i;
+            continue;
