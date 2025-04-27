@@ -98,3 +98,5 @@ std::vector<std::string> tokenize(const std::string& line) {
             ++i;
             continue;
         }
+
+        current.push_back(ch);
