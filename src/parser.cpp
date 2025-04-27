@@ -110,3 +110,5 @@ std::vector<std::string> tokenize(const std::string& line) {
     flush();
     return tokens;
 }
+
+static std::string lookup_var(
