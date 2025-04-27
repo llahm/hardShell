@@ -112,3 +112,4 @@ std::vector<std::string> tokenize(const std::string& line) {
 }
 
 static std::string lookup_var(
+    const std::string& name,
