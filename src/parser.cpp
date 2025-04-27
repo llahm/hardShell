@@ -109,3 +109,4 @@ std::vector<std::string> tokenize(const std::string& line) {
 
     flush();
     return tokens;
+}
