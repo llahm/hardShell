@@ -128,3 +128,4 @@ std::string expand_vars(
     std::string out;
     for (std::size_t i = 0; i < token.size(); ++i) {
         if (token[i] == '$' && i + 1 < token.size()) {
+            if (token[i + 1] == '{') {
