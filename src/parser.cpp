@@ -123,3 +123,4 @@ static std::string lookup_var(
 }
 
 std::string expand_vars(
+    const std::string& token,
