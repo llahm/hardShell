@@ -127,3 +127,4 @@ std::string expand_vars(
     const std::unordered_map<std::string, std::string>& env) {
     std::string out;
     for (std::size_t i = 0; i < token.size(); ++i) {
+        if (token[i] == '$' && i + 1 < token.size()) {
