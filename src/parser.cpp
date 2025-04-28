@@ -125,3 +125,4 @@ static std::string lookup_var(
 std::string expand_vars(
     const std::string& token,
     const std::unordered_map<std::string, std::string>& env) {
+    std::string out;
