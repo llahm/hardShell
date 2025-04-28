@@ -117,3 +117,4 @@ static std::string lookup_var(
     auto it = env.find(name);
     if (it != env.end()) {
         return it->second;
+    }
