@@ -119,3 +119,4 @@ static std::string lookup_var(
         return it->second;
     }
     const char* sys = std::getenv(name.c_str());
+    return sys ? std::string(sys) : std::string();
