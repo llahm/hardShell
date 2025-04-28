@@ -113,3 +113,4 @@ std::vector<std::string> tokenize(const std::string& line) {
 
 static std::string lookup_var(
     const std::string& name,
+    const std::unordered_map<std::string, std::string>& env) {
