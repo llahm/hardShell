@@ -118,3 +118,4 @@ static std::string lookup_var(
     if (it != env.end()) {
         return it->second;
     }
+    const char* sys = std::getenv(name.c_str());
