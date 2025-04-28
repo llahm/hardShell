@@ -130,3 +130,4 @@ std::string expand_vars(
         if (token[i] == '$' && i + 1 < token.size()) {
             if (token[i + 1] == '{') {
                 std::size_t end = token.find('}', i + 2);
+                if (end != std::string::npos) {
