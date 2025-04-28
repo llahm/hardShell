@@ -121,3 +121,5 @@ static std::string lookup_var(
     const char* sys = std::getenv(name.c_str());
     return sys ? std::string(sys) : std::string();
 }
+
+std::string expand_vars(
