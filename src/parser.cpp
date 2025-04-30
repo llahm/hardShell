@@ -135,3 +135,4 @@ std::string expand_vars(
                     i = end;
                     continue;
                 }
+            } else if (std::isalnum(static_cast<unsigned char>(token[i + 1])) || token[i + 1] == '_') {
