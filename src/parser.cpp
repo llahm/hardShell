@@ -146,3 +146,4 @@ std::string expand_vars(
                 continue;
             }
         }
+        out.push_back(token[i]);
