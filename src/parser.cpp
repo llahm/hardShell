@@ -140,3 +140,4 @@ std::string expand_vars(
                 while (j < token.size() &&
                        (std::isalnum(static_cast<unsigned char>(token[j])) || token[j] == '_')) {
                     ++j;
+                }
