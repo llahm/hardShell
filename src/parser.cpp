@@ -145,3 +145,4 @@ std::string expand_vars(
                 i = j - 1;
                 continue;
             }
+        }
