@@ -131,3 +131,4 @@ std::string expand_vars(
             if (token[i + 1] == '{') {
                 std::size_t end = token.find('}', i + 2);
                 if (end != std::string::npos) {
+                    out += lookup_var(token.substr(i + 2, end - (i + 2)), env);
