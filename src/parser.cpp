@@ -141,3 +141,4 @@ std::string expand_vars(
                        (std::isalnum(static_cast<unsigned char>(token[j])) || token[j] == '_')) {
                     ++j;
                 }
+                out += lookup_var(token.substr(i + 1, j - (i + 1)), env);
