@@ -142,3 +142,4 @@ std::string expand_vars(
                     ++j;
                 }
                 out += lookup_var(token.substr(i + 1, j - (i + 1)), env);
+                i = j - 1;
