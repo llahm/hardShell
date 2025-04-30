@@ -136,3 +136,4 @@ std::string expand_vars(
                     continue;
                 }
             } else if (std::isalnum(static_cast<unsigned char>(token[i + 1])) || token[i + 1] == '_') {
+                std::size_t j = i + 1;
