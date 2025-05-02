@@ -148,3 +148,4 @@ std::string expand_vars(
         }
         out.push_back(token[i]);
     }
+    return out;
