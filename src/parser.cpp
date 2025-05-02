@@ -152,3 +152,4 @@ std::string expand_vars(
 }
 
 std::vector<Command> parse_line(
+    const std::string& line,
