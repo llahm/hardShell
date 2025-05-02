@@ -150,3 +150,5 @@ std::string expand_vars(
     }
     return out;
 }
+
+std::vector<Command> parse_line(
