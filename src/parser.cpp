@@ -157,3 +157,5 @@ std::vector<Command> parse_line(
     auto tokens = tokenize(line);
     std::vector<Command> commands;
     Command current;
+
+    for (std::size_t i = 0; i < tokens.size(); ++i) {
