@@ -155,3 +155,4 @@ std::vector<Command> parse_line(
     const std::string& line,
     const std::unordered_map<std::string, std::string>& env) {
     auto tokens = tokenize(line);
+    std::vector<Command> commands;
