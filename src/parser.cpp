@@ -173,3 +173,4 @@ std::vector<Command> parse_line(
         if (tok == ">" || tok == ">>") {
             if (i + 1 >= tokens.size()) {
                 throw std::runtime_error("Missing output file after redirection");
+            }
