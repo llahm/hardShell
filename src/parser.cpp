@@ -174,3 +174,4 @@ std::vector<Command> parse_line(
             if (i + 1 >= tokens.size()) {
                 throw std::runtime_error("Missing output file after redirection");
             }
+            current.output_file = expand_vars(tokens[++i], env);
