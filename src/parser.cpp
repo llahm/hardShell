@@ -178,3 +178,5 @@ std::vector<Command> parse_line(
             current.append_output = (tok == ">>");
             continue;
         }
+
+        if (tok == "<") {
