@@ -160,3 +160,5 @@ std::vector<Command> parse_line(
 
     for (std::size_t i = 0; i < tokens.size(); ++i) {
         const std::string& tok = tokens[i];
+
+        if (tok == ";" || tok == "&&") {
