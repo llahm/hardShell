@@ -165,3 +165,4 @@ std::vector<Command> parse_line(
             if (!current.args.empty()) {
                 current.next_op = (tok == ";") ? ChainOp::Sequence : ChainOp::AndIf;
                 commands.push_back(current);
+                current = Command{};
