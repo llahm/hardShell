@@ -162,3 +162,4 @@ std::vector<Command> parse_line(
         const std::string& tok = tokens[i];
 
         if (tok == ";" || tok == "&&") {
+            if (!current.args.empty()) {
