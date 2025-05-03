@@ -169,3 +169,5 @@ std::vector<Command> parse_line(
             }
             continue;
         }
+
+        if (tok == ">" || tok == ">>") {
