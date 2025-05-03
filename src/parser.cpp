@@ -168,3 +168,4 @@ std::vector<Command> parse_line(
                 current = Command{};
             }
             continue;
+        }
