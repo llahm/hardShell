@@ -175,3 +175,4 @@ std::vector<Command> parse_line(
                 throw std::runtime_error("Missing output file after redirection");
             }
             current.output_file = expand_vars(tokens[++i], env);
+            current.append_output = (tok == ">>");
