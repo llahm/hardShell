@@ -177,3 +177,4 @@ std::vector<Command> parse_line(
             current.output_file = expand_vars(tokens[++i], env);
             current.append_output = (tok == ">>");
             continue;
+        }
