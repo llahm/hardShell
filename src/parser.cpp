@@ -180,3 +180,4 @@ std::vector<Command> parse_line(
         }
 
         if (tok == "<") {
+            if (i + 1 >= tokens.size()) {
