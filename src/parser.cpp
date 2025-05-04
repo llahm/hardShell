@@ -183,3 +183,4 @@ std::vector<Command> parse_line(
             if (i + 1 >= tokens.size()) {
                 throw std::runtime_error("Missing input file after '<'");
             }
+            current.input_file = expand_vars(tokens[++i], env);
