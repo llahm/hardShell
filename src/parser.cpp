@@ -185,3 +185,4 @@ std::vector<Command> parse_line(
             }
             current.input_file = expand_vars(tokens[++i], env);
             continue;
+        }
