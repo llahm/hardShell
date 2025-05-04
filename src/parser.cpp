@@ -192,3 +192,4 @@ std::vector<Command> parse_line(
 
     if (!current.args.empty()) {
         commands.push_back(current);
+    }
