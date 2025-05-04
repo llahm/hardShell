@@ -186,3 +186,5 @@ std::vector<Command> parse_line(
             current.input_file = expand_vars(tokens[++i], env);
             continue;
         }
+
+        current.args.push_back(expand_vars(tok, env));
