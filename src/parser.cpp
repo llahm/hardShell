@@ -195,3 +195,4 @@ std::vector<Command> parse_line(
     }
 
     return commands;
+}
