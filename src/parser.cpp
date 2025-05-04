@@ -189,3 +189,5 @@ std::vector<Command> parse_line(
 
         current.args.push_back(expand_vars(tok, env));
     }
+
+    if (!current.args.empty()) {
