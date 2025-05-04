@@ -182,3 +182,4 @@ std::vector<Command> parse_line(
         if (tok == "<") {
             if (i + 1 >= tokens.size()) {
                 throw std::runtime_error("Missing input file after '<'");
+            }
