@@ -19,3 +19,4 @@ public:
 private:
     std::size_t max_entries_;
     std::vector<std::string> entries_;
+};
