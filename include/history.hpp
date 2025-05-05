@@ -4,3 +4,5 @@
 #include <vector>
 
 namespace hsh {
+
+class History {
