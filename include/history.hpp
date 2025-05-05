@@ -17,3 +17,4 @@ public:
     bool load_from_file(const std::string& path);
 
 private:
+    std::size_t max_entries_;
