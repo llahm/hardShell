@@ -11,3 +11,4 @@ public:
 
     void add(const std::string& line);
     const std::vector<std::string>& entries() const;
+    std::vector<std::string> search(const std::string& query) const;
