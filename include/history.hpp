@@ -15,3 +15,5 @@ public:
     void clear();
     bool save_to_file(const std::string& path) const;
     bool load_from_file(const std::string& path);
+
+private:
