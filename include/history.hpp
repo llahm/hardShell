@@ -13,3 +13,4 @@ public:
     const std::vector<std::string>& entries() const;
     std::vector<std::string> search(const std::string& query) const;
     void clear();
+    bool save_to_file(const std::string& path) const;
