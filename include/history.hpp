@@ -10,3 +10,4 @@ public:
     explicit History(std::size_t max_entries = 500);
 
     void add(const std::string& line);
+    const std::vector<std::string>& entries() const;
