@@ -6,3 +6,4 @@
 namespace hsh {
 
 class History {
+public:
