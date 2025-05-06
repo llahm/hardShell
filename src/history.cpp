@@ -11,3 +11,4 @@ void History::add(const std::string& line) {
     if (!entries_.empty() && entries_.back() == line) return;
     if (entries_.size() >= max_entries_) {
         entries_.erase(entries_.begin());
+    }
