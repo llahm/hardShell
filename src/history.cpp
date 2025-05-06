@@ -8,3 +8,4 @@ History::History(std::size_t max_entries) : max_entries_(max_entries) {}
 
 void History::add(const std::string& line) {
     if (line.empty()) return;
+    if (!entries_.empty() && entries_.back() == line) return;
