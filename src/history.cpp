@@ -3,3 +3,5 @@
 #include <fstream>
 
 namespace hsh {
+
+History::History(std::size_t max_entries) : max_entries_(max_entries) {}
