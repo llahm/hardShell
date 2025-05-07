@@ -30,3 +30,4 @@ std::vector<std::string> History::search(const std::string& query) const {
 }
 
 void History::clear() {
+    entries_.clear();
