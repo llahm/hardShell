@@ -35,3 +35,4 @@ void History::clear() {
 
 bool History::save_to_file(const std::string& path) const {
     std::ofstream out(path);
+    if (!out) return false;
