@@ -13,3 +13,4 @@ void History::add(const std::string& line) {
         entries_.erase(entries_.begin());
     }
     entries_.push_back(line);
+}
