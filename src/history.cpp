@@ -23,3 +23,4 @@ std::vector<std::string> History::search(const std::string& query) const {
     std::vector<std::string> matches;
     for (const auto& entry : entries_) {
         if (entry.find(query) != std::string::npos) {
+            matches.push_back(entry);
