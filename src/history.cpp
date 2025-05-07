@@ -28,3 +28,5 @@ std::vector<std::string> History::search(const std::string& query) const {
     }
     return matches;
 }
+
+void History::clear() {
