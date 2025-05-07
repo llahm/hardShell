@@ -12,3 +12,4 @@ void History::add(const std::string& line) {
     if (entries_.size() >= max_entries_) {
         entries_.erase(entries_.begin());
     }
+    entries_.push_back(line);
