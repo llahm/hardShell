@@ -20,3 +20,4 @@ const std::vector<std::string>& History::entries() const {
 }
 
 std::vector<std::string> History::search(const std::string& query) const {
+    std::vector<std::string> matches;
