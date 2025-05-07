@@ -16,3 +16,4 @@ void History::add(const std::string& line) {
 }
 
 const std::vector<std::string>& History::entries() const {
+    return entries_;
