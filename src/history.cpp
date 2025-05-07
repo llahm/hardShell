@@ -26,3 +26,4 @@ std::vector<std::string> History::search(const std::string& query) const {
             matches.push_back(entry);
         }
     }
+    return matches;
