@@ -50,3 +50,4 @@ bool History::load_from_file(const std::string& path) {
         add(line);
     }
     return true;
+}
