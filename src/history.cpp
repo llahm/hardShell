@@ -38,3 +38,4 @@ bool History::save_to_file(const std::string& path) const {
     if (!out) return false;
     for (const auto& entry : entries_) {
         out << entry << '\n';
+    }
