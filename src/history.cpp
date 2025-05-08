@@ -48,3 +48,4 @@ bool History::load_from_file(const std::string& path) {
     std::string line;
     while (std::getline(in, line)) {
         add(line);
+    }
