@@ -46,3 +46,4 @@ bool History::load_from_file(const std::string& path) {
     std::ifstream in(path);
     if (!in) return false;
     std::string line;
+    while (std::getline(in, line)) {
