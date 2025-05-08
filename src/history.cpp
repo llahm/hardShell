@@ -51,3 +51,5 @@ bool History::load_from_file(const std::string& path) {
     }
     return true;
 }
+
+} // namespace hsh
