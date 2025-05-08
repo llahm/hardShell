@@ -41,3 +41,5 @@ bool History::save_to_file(const std::string& path) const {
     }
     return true;
 }
+
+bool History::load_from_file(const std::string& path) {
