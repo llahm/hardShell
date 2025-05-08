@@ -44,3 +44,4 @@ bool History::save_to_file(const std::string& path) const {
 
 bool History::load_from_file(const std::string& path) {
     std::ifstream in(path);
+    if (!in) return false;
