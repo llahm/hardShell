@@ -11,3 +11,4 @@
 namespace hsh {
 
 struct ShellState {
+    std::filesystem::path cwd;
