@@ -20,3 +20,5 @@ struct ShellState {
 
     ShellState();
 };
+
+bool is_builtin(const std::string& cmd);
