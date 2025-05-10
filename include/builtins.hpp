@@ -22,3 +22,4 @@ struct ShellState {
 };
 
 bool is_builtin(const std::string& cmd);
+int run_builtin(
