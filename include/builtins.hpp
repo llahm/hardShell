@@ -19,3 +19,4 @@ struct ShellState {
     int last_status = 0;
 
     ShellState();
+};
