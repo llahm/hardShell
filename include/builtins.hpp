@@ -14,3 +14,4 @@ struct ShellState {
     std::filesystem::path cwd;
     std::unordered_map<std::string, std::string> env;
     std::unordered_map<std::string, std::string> aliases;
+    History history;
