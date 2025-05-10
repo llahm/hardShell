@@ -17,3 +17,5 @@ struct ShellState {
     History history;
     bool running = true;
     int last_status = 0;
+
+    ShellState();
