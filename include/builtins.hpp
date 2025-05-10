@@ -16,3 +16,4 @@ struct ShellState {
     std::unordered_map<std::string, std::string> aliases;
     History history;
     bool running = true;
+    int last_status = 0;
