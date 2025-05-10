@@ -9,3 +9,5 @@
 #include <vector>
 
 namespace hsh {
+
+struct ShellState {
