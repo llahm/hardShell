@@ -15,3 +15,5 @@ ShellState::ShellState() : cwd(fs::current_path()) {
     env["SHELL"] = "hardShell";
     env["VERSION"] = "0.1.0";
 }
+
+bool is_builtin(const std::string& cmd) {
