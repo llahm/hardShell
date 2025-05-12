@@ -10,3 +10,5 @@
 namespace fs = std::filesystem;
 
 namespace hsh {
+
+ShellState::ShellState() : cwd(fs::current_path()) {
