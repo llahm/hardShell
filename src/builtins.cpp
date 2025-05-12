@@ -6,3 +6,5 @@
 #include <iomanip>
 #include <sstream>
 #include <unordered_set>
+
+namespace fs = std::filesystem;
