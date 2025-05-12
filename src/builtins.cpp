@@ -14,3 +14,4 @@ namespace hsh {
 ShellState::ShellState() : cwd(fs::current_path()) {
     env["SHELL"] = "hardShell";
     env["VERSION"] = "0.1.0";
+}
