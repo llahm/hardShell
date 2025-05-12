@@ -18,3 +18,4 @@ ShellState::ShellState() : cwd(fs::current_path()) {
 
 bool is_builtin(const std::string& cmd) {
     static const std::unordered_set<std::string> kBuiltins{
+        "cd", "pwd", "ls", "dir", "mkdir", "rmdir", "touch", "rm",
