@@ -26,3 +26,4 @@ bool is_builtin(const std::string& cmd) {
 }
 
 static fs::path resolve_path(const ShellState& state, const std::string& raw) {
+    fs::path p(raw);
