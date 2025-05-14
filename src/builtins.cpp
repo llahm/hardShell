@@ -22,3 +22,4 @@ bool is_builtin(const std::string& cmd) {
         "cp", "mv", "cat", "echo", "env", "export", "set", "unset",
         "alias", "unalias", "history", "which", "clear", "help", "exit", "quit"
     };
+    return kBuiltins.count(cmd) > 0;
