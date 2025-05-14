@@ -34,3 +34,4 @@ static int cmd_cd(const std::vector<std::string>& args, ShellState& state, std::
     fs::path target;
     if (args.size() < 2) {
         const char* home = std::getenv("USERPROFILE");
+        if (!home) home = std::getenv("HOME");
