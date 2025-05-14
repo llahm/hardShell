@@ -23,3 +23,4 @@ bool is_builtin(const std::string& cmd) {
         "alias", "unalias", "history", "which", "clear", "help", "exit", "quit"
     };
     return kBuiltins.count(cmd) > 0;
+}
