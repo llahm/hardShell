@@ -33,3 +33,4 @@ static fs::path resolve_path(const ShellState& state, const std::string& raw) {
 static int cmd_cd(const std::vector<std::string>& args, ShellState& state, std::ostream& err) {
     fs::path target;
     if (args.size() < 2) {
+        const char* home = std::getenv("USERPROFILE");
