@@ -24,3 +24,5 @@ bool is_builtin(const std::string& cmd) {
     };
     return kBuiltins.count(cmd) > 0;
 }
+
+static fs::path resolve_path(const ShellState& state, const std::string& raw) {
