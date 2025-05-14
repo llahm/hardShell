@@ -21,3 +21,4 @@ bool is_builtin(const std::string& cmd) {
         "cd", "pwd", "ls", "dir", "mkdir", "rmdir", "touch", "rm",
         "cp", "mv", "cat", "echo", "env", "export", "set", "unset",
         "alias", "unalias", "history", "which", "clear", "help", "exit", "quit"
+    };
