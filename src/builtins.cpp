@@ -20,3 +20,4 @@ bool is_builtin(const std::string& cmd) {
     static const std::unordered_set<std::string> kBuiltins{
         "cd", "pwd", "ls", "dir", "mkdir", "rmdir", "touch", "rm",
         "cp", "mv", "cat", "echo", "env", "export", "set", "unset",
+        "alias", "unalias", "history", "which", "clear", "help", "exit", "quit"
