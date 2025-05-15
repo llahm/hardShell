@@ -42,3 +42,4 @@ static int cmd_cd(const std::vector<std::string>& args, ShellState& state, std::
     std::error_code ec;
     fs::path canonical = fs::weakly_canonical(target, ec);
     if (ec || !fs::exists(canonical, ec) || !fs::is_directory(canonical, ec)) {
+        err << "cd: no such directory: " << target.string() << "\n";
