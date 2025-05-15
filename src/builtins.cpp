@@ -46,3 +46,4 @@ static int cmd_cd(const std::vector<std::string>& args, ShellState& state, std::
         return 1;
     }
     state.cwd = canonical;
+    fs::current_path(canonical, ec);
