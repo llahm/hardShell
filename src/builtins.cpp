@@ -40,3 +40,4 @@ static int cmd_cd(const std::vector<std::string>& args, ShellState& state, std::
         target = resolve_path(state, args[1]);
     }
     std::error_code ec;
+    fs::path canonical = fs::weakly_canonical(target, ec);
