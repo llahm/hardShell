@@ -45,3 +45,4 @@ static int cmd_cd(const std::vector<std::string>& args, ShellState& state, std::
         err << "cd: no such directory: " << target.string() << "\n";
         return 1;
     }
+    state.cwd = canonical;
