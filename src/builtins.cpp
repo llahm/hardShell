@@ -38,3 +38,4 @@ static int cmd_cd(const std::vector<std::string>& args, ShellState& state, std::
         target = home ? fs::path(home) : state.cwd;
     } else {
         target = resolve_path(state, args[1]);
+    }
