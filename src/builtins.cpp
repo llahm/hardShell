@@ -51,3 +51,4 @@ static int cmd_cd(const std::vector<std::string>& args, ShellState& state, std::
 }
 
 static int cmd_ls(const std::vector<std::string>& args, const ShellState& state, std::ostream& out, std::ostream& err) {
+    bool show_all = false;
