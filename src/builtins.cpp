@@ -39,3 +39,4 @@ static int cmd_cd(const std::vector<std::string>& args, ShellState& state, std::
     } else {
         target = resolve_path(state, args[1]);
     }
+    std::error_code ec;
