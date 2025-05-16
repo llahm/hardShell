@@ -61,3 +61,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
         }
     }
     fs::path target = raw_path.empty() ? state.cwd : resolve_path(state, raw_path);
+    std::error_code ec;
