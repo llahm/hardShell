@@ -55,3 +55,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
     std::string raw_path;
     for (std::size_t i = 1; i < args.size(); ++i) {
         if (args[i] == "-a" || args[i] == "-la" || args[i] == "-al") {
+            show_all = true;
