@@ -60,3 +60,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
             raw_path = args[i];
         }
     }
+    fs::path target = raw_path.empty() ? state.cwd : resolve_path(state, raw_path);
