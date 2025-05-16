@@ -65,3 +65,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
     if (!fs::exists(target, ec)) {
         err << "ls: cannot access '" << target.string() << "'\n";
         return 1;
+    }
