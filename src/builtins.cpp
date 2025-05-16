@@ -59,3 +59,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
         } else {
             raw_path = args[i];
         }
+    }
