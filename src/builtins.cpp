@@ -70,3 +70,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
         out << target.filename().string() << "\n";
         return 0;
     }
+    std::vector<fs::directory_entry> entries;
