@@ -80,3 +80,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
         return a.path().filename().string() < b.path().filename().string();
     });
     for (const auto& entry : entries) {
+        std::string name = entry.path().filename().string();
