@@ -72,3 +72,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
     }
     std::vector<fs::directory_entry> entries;
     for (const auto& entry : fs::directory_iterator(target, ec)) {
+        std::string name = entry.path().filename().string();
