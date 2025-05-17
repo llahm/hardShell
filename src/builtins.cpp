@@ -68,3 +68,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
     }
     if (!fs::is_directory(target, ec)) {
         out << target.filename().string() << "\n";
+        return 0;
