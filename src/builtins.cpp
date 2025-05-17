@@ -76,3 +76,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
         if (!show_all && !name.empty() && name[0] == '.') continue;
         entries.push_back(entry);
     }
+    std::sort(entries.begin(), entries.end(), [](const auto& a, const auto& b) {
