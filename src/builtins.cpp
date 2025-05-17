@@ -78,3 +78,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
     }
     std::sort(entries.begin(), entries.end(), [](const auto& a, const auto& b) {
         return a.path().filename().string() < b.path().filename().string();
+    });
