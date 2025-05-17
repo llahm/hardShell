@@ -74,3 +74,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
     for (const auto& entry : fs::directory_iterator(target, ec)) {
         std::string name = entry.path().filename().string();
         if (!show_all && !name.empty() && name[0] == '.') continue;
+        entries.push_back(entry);
