@@ -91,3 +91,4 @@ static int cmd_mkdir(const std::vector<std::string>& args, const ShellState& sta
     if (args.size() < 2) {
         err << "mkdir: missing operand\n";
         return 1;
+    }
