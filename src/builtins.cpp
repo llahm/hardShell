@@ -84,3 +84,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
         if (entry.is_directory(ec)) name += "/";
         out << name << "\n";
     }
+    return 0;
