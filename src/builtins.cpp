@@ -85,3 +85,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
         out << name << "\n";
     }
     return 0;
+}
