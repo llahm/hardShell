@@ -81,3 +81,4 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
     });
     for (const auto& entry : entries) {
         std::string name = entry.path().filename().string();
+        if (entry.is_directory(ec)) name += "/";
