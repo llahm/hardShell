@@ -86,3 +86,5 @@ static int cmd_ls(const std::vector<std::string>& args, const ShellState& state,
     }
     return 0;
 }
+
+static int cmd_mkdir(const std::vector<std::string>& args, const ShellState& state, std::ostream& err) {
