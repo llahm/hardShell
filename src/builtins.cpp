@@ -108,3 +108,4 @@ static int cmd_touch(const std::vector<std::string>& args, const ShellState& sta
         return 1;
     }
     for (std::size_t i = 1; i < args.size(); ++i) {
+        fs::path p = resolve_path(state, args[i]);
