@@ -94,3 +94,4 @@ static int cmd_mkdir(const std::vector<std::string>& args, const ShellState& sta
     }
     std::error_code ec;
     for (std::size_t i = 1; i < args.size(); ++i) {
+        if (!fs::create_directories(resolve_path(state, args[i]), ec) && ec) {
