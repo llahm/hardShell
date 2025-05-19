@@ -93,3 +93,4 @@ static int cmd_mkdir(const std::vector<std::string>& args, const ShellState& sta
         return 1;
     }
     std::error_code ec;
+    for (std::size_t i = 1; i < args.size(); ++i) {
