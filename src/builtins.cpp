@@ -100,3 +100,4 @@ static int cmd_mkdir(const std::vector<std::string>& args, const ShellState& sta
         }
     }
     return 0;
+}
