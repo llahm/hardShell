@@ -111,3 +111,4 @@ static int cmd_touch(const std::vector<std::string>& args, const ShellState& sta
         fs::path p = resolve_path(state, args[i]);
         std::ofstream f(p, std::ios::app);
         if (!f) {
+            err << "touch: cannot create '" << args[i] << "'\n";
