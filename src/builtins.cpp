@@ -98,3 +98,4 @@ static int cmd_mkdir(const std::vector<std::string>& args, const ShellState& sta
             err << "mkdir: failed for '" << args[i] << "': " << ec.message() << "\n";
             return 1;
         }
+    }
