@@ -106,3 +106,4 @@ static int cmd_touch(const std::vector<std::string>& args, const ShellState& sta
     if (args.size() < 2) {
         err << "touch: missing file operand\n";
         return 1;
+    }
