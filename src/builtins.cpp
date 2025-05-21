@@ -130,3 +130,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
         return 1;
     }
     std::error_code ec;
+    for (const auto& t : targets) {
