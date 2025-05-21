@@ -128,3 +128,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
     if (targets.empty()) {
         err << "rm: missing operand\n";
         return 1;
+    }
