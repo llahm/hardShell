@@ -117,3 +117,5 @@ static int cmd_touch(const std::vector<std::string>& args, const ShellState& sta
     }
     return 0;
 }
+
+static int cmd_rm(const std::vector<std::string>& args, const ShellState& state, std::ostream& err) {
