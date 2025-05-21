@@ -113,3 +113,4 @@ static int cmd_touch(const std::vector<std::string>& args, const ShellState& sta
         if (!f) {
             err << "touch: cannot create '" << args[i] << "'\n";
             return 1;
+        }
