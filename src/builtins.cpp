@@ -121,3 +121,4 @@ static int cmd_touch(const std::vector<std::string>& args, const ShellState& sta
 static int cmd_rm(const std::vector<std::string>& args, const ShellState& state, std::ostream& err) {
     bool recursive = false;
     std::vector<std::string> targets;
+    for (std::size_t i = 1; i < args.size(); ++i) {
