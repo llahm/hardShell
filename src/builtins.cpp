@@ -129,3 +129,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
         err << "rm: missing operand\n";
         return 1;
     }
+    std::error_code ec;
