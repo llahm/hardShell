@@ -124,3 +124,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
     for (std::size_t i = 1; i < args.size(); ++i) {
         if (args[i] == "-r" || args[i] == "-rf") recursive = true;
         else targets.push_back(args[i]);
+    }
