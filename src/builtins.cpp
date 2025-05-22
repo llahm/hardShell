@@ -138,3 +138,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
         }
         if (recursive) fs::remove_all(p, ec);
         else fs::remove(p, ec);
+        if (ec) {
