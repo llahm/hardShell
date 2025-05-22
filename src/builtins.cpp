@@ -136,3 +136,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
             err << "rm: cannot remove '" << t << "': no such file or directory\n";
             return 1;
         }
+        if (recursive) fs::remove_all(p, ec);
