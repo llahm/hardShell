@@ -143,3 +143,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
             return 1;
         }
     }
+    return 0;
