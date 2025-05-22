@@ -135,3 +135,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
         if (!fs::exists(p, ec)) {
             err << "rm: cannot remove '" << t << "': no such file or directory\n";
             return 1;
+        }
