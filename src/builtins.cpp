@@ -132,3 +132,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
     std::error_code ec;
     for (const auto& t : targets) {
         fs::path p = resolve_path(state, t);
+        if (!fs::exists(p, ec)) {
