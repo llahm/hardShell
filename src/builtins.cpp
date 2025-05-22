@@ -142,3 +142,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
             err << "rm: failed for '" << t << "': " << ec.message() << "\n";
             return 1;
         }
+    }
