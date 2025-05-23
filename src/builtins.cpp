@@ -163,3 +163,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
         dst /= src.filename();
     }
     if (move) {
+        fs::rename(src, dst, ec);
