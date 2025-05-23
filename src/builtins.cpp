@@ -156,3 +156,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
     fs::path dst = resolve_path(state, args[2]);
     std::error_code ec;
     if (!fs::exists(src, ec)) {
+        err << name << ": cannot stat '" << args[1] << "'\n";
