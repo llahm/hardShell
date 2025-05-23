@@ -152,3 +152,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
         err << name << ": missing source or destination\n";
         return 1;
     }
+    fs::path src = resolve_path(state, args[1]);
