@@ -159,3 +159,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
         err << name << ": cannot stat '" << args[1] << "'\n";
         return 1;
     }
+    if (fs::is_directory(dst, ec)) {
