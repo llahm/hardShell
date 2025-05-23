@@ -147,3 +147,4 @@ static int cmd_rm(const std::vector<std::string>& args, const ShellState& state,
 }
 
 static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& state, std::ostream& err, bool move) {
+    const char* name = move ? "mv" : "cp";
