@@ -158,3 +158,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
     if (!fs::exists(src, ec)) {
         err << name << ": cannot stat '" << args[1] << "'\n";
         return 1;
+    }
