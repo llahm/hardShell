@@ -162,3 +162,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
     if (fs::is_directory(dst, ec)) {
         dst /= src.filename();
     }
+    if (move) {
