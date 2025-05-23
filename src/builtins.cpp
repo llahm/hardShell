@@ -150,3 +150,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
     const char* name = move ? "mv" : "cp";
     if (args.size() < 3) {
         err << name << ": missing source or destination\n";
+        return 1;
