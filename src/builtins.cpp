@@ -168,3 +168,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
         fs::copy(src, dst, fs::copy_options::overwrite_existing | fs::copy_options::recursive, ec);
     }
     if (ec) {
+        err << name << ": " << ec.message() << "\n";
