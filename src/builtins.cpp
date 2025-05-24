@@ -177,3 +177,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
 static int cmd_cat(const std::vector<std::string>& args, const ShellState& state, std::ostream& out, std::ostream& err) {
     if (args.size() < 2) {
         err << "cat: missing file operand\n";
+        return 1;
