@@ -184,3 +184,4 @@ static int cmd_cat(const std::vector<std::string>& args, const ShellState& state
         if (!in) {
             err << "cat: cannot open '" << args[i] << "'\n";
             return 1;
+        }
