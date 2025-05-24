@@ -181,3 +181,4 @@ static int cmd_cat(const std::vector<std::string>& args, const ShellState& state
     }
     for (std::size_t i = 1; i < args.size(); ++i) {
         std::ifstream in(resolve_path(state, args[i]));
+        if (!in) {
