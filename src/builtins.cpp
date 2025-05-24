@@ -178,3 +178,4 @@ static int cmd_cat(const std::vector<std::string>& args, const ShellState& state
     if (args.size() < 2) {
         err << "cat: missing file operand\n";
         return 1;
+    }
