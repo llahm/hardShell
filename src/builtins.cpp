@@ -172,3 +172,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
         return 1;
     }
     return 0;
+}
