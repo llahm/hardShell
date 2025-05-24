@@ -179,3 +179,4 @@ static int cmd_cat(const std::vector<std::string>& args, const ShellState& state
         err << "cat: missing file operand\n";
         return 1;
     }
+    for (std::size_t i = 1; i < args.size(); ++i) {
