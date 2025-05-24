@@ -171,3 +171,4 @@ static int cmd_cp_or_mv(const std::vector<std::string>& args, const ShellState& 
         err << name << ": " << ec.message() << "\n";
         return 1;
     }
+    return 0;
