@@ -199,3 +199,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
     }
     if (is_builtin(target)) {
         out << target << ": hardShell built-in command\n";
+        return 0;
