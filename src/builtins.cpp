@@ -188,3 +188,4 @@ static int cmd_cat(const std::vector<std::string>& args, const ShellState& state
         out << in.rdbuf();
     }
     return 0;
+}
