@@ -196,3 +196,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
     if (state.aliases.count(target)) {
         out << target << ": aliased to '" << state.aliases.at(target) << "'\n";
         return 0;
+    }
