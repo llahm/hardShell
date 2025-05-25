@@ -197,3 +197,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
         out << target << ": aliased to '" << state.aliases.at(target) << "'\n";
         return 0;
     }
+    if (is_builtin(target)) {
