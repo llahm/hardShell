@@ -189,3 +189,5 @@ static int cmd_cat(const std::vector<std::string>& args, const ShellState& state
     }
     return 0;
 }
+
+static int cmd_which(const std::vector<std::string>& args, const ShellState& state, std::ostream& out) {
