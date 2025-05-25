@@ -202,3 +202,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
         return 0;
     }
     const char* path_env = std::getenv("PATH");
+    if (!path_env) return 1;
