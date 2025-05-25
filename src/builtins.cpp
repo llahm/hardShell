@@ -201,3 +201,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
         out << target << ": hardShell built-in command\n";
         return 0;
     }
+    const char* path_env = std::getenv("PATH");
