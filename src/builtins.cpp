@@ -193,3 +193,4 @@ static int cmd_cat(const std::vector<std::string>& args, const ShellState& state
 static int cmd_which(const std::vector<std::string>& args, const ShellState& state, std::ostream& out) {
     if (args.size() < 2) return 1;
     const std::string& target = args[1];
+    if (state.aliases.count(target)) {
