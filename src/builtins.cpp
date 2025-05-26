@@ -207,3 +207,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
     std::string dir;
     while (std::getline(ss, dir, ';')) {
         for (const std::string& ext : {"", ".exe", ".cmd", ".bat"}) {
+            fs::path candidate = fs::path(dir) / (target + ext);
