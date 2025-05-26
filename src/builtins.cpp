@@ -213,3 +213,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
                 out << candidate.string() << "\n";
                 return 0;
             }
+        }
