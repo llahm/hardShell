@@ -210,3 +210,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
             fs::path candidate = fs::path(dir) / (target + ext);
             std::error_code ec;
             if (fs::exists(candidate, ec) && !fs::is_directory(candidate, ec)) {
+                out << candidate.string() << "\n";
