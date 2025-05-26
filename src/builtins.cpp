@@ -206,3 +206,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
     std::stringstream ss(path_env);
     std::string dir;
     while (std::getline(ss, dir, ';')) {
+        for (const std::string& ext : {"", ".exe", ".cmd", ".bat"}) {
