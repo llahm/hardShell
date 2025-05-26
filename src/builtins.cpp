@@ -211,3 +211,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
             std::error_code ec;
             if (fs::exists(candidate, ec) && !fs::is_directory(candidate, ec)) {
                 out << candidate.string() << "\n";
+                return 0;
