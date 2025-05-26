@@ -205,3 +205,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
     if (!path_env) return 1;
     std::stringstream ss(path_env);
     std::string dir;
+    while (std::getline(ss, dir, ';')) {
