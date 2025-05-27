@@ -231,3 +231,4 @@ int run_builtin(
         return args.size() > 1 ? std::atoi(args[1].c_str()) : 0;
     }
     if (cmd == "pwd") {
+        out << state.cwd.string() << "\n";
