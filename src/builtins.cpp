@@ -223,3 +223,4 @@ int run_builtin(
     ShellState& state,
     std::ostream& out,
     std::ostream& err) {
+    if (args.empty()) return 0;
