@@ -225,3 +225,5 @@ int run_builtin(
     std::ostream& err) {
     if (args.empty()) return 0;
     const std::string& cmd = args[0];
+
+    if (cmd == "exit" || cmd == "quit") {
