@@ -222,3 +222,4 @@ int run_builtin(
     const std::vector<std::string>& args,
     ShellState& state,
     std::ostream& out,
+    std::ostream& err) {
