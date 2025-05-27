@@ -227,3 +227,4 @@ int run_builtin(
     const std::string& cmd = args[0];
 
     if (cmd == "exit" || cmd == "quit") {
+        state.running = false;
