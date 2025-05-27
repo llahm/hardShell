@@ -232,3 +232,4 @@ int run_builtin(
     }
     if (cmd == "pwd") {
         out << state.cwd.string() << "\n";
+        return 0;
