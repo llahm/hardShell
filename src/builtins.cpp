@@ -228,3 +228,4 @@ int run_builtin(
 
     if (cmd == "exit" || cmd == "quit") {
         state.running = false;
+        return args.size() > 1 ? std::atoi(args[1].c_str()) : 0;
