@@ -221,3 +221,4 @@ static int cmd_which(const std::vector<std::string>& args, const ShellState& sta
 int run_builtin(
     const std::vector<std::string>& args,
     ShellState& state,
+    std::ostream& out,
