@@ -241,3 +241,4 @@ int run_builtin(
     if (cmd == "touch") return cmd_touch(args, state, err);
     if (cmd == "rm") return cmd_rm(args, state, err);
     if (cmd == "cp") return cmd_cp_or_mv(args, state, err, false);
+    if (cmd == "mv") return cmd_cp_or_mv(args, state, err, true);
