@@ -239,3 +239,4 @@ int run_builtin(
     if (cmd == "mkdir") return cmd_mkdir(args, state, err);
     if (cmd == "rmdir") return cmd_rm({"rm", "-r", args.size() > 1 ? args[1] : ""}, state, err);
     if (cmd == "touch") return cmd_touch(args, state, err);
+    if (cmd == "rm") return cmd_rm(args, state, err);
