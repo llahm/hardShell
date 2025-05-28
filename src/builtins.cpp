@@ -243,3 +243,4 @@ int run_builtin(
     if (cmd == "cp") return cmd_cp_or_mv(args, state, err, false);
     if (cmd == "mv") return cmd_cp_or_mv(args, state, err, true);
     if (cmd == "cat") return cmd_cat(args, state, out, err);
+    if (cmd == "echo") {
