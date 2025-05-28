@@ -250,3 +250,4 @@ int run_builtin(
         }
         out << "\n";
         return 0;
+    }
