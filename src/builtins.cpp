@@ -252,3 +252,4 @@ int run_builtin(
         return 0;
     }
     if (cmd == "env") {
+        for (const auto& kv : state.env) {
