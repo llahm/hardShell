@@ -244,3 +244,4 @@ int run_builtin(
     if (cmd == "mv") return cmd_cp_or_mv(args, state, err, true);
     if (cmd == "cat") return cmd_cat(args, state, out, err);
     if (cmd == "echo") {
+        for (std::size_t i = 1; i < args.size(); ++i) {
