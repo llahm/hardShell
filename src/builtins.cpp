@@ -234,3 +234,4 @@ int run_builtin(
         out << state.cwd.string() << "\n";
         return 0;
     }
+    if (cmd == "cd") return cmd_cd(args, state, err);
