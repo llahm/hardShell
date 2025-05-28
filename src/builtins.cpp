@@ -249,3 +249,4 @@ int run_builtin(
             out << args[i];
         }
         out << "\n";
+        return 0;
