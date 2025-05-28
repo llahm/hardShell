@@ -246,3 +246,4 @@ int run_builtin(
     if (cmd == "echo") {
         for (std::size_t i = 1; i < args.size(); ++i) {
             if (i > 1) out << ' ';
+            out << args[i];
