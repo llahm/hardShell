@@ -236,3 +236,4 @@ int run_builtin(
     }
     if (cmd == "cd") return cmd_cd(args, state, err);
     if (cmd == "ls" || cmd == "dir") return cmd_ls(args, state, out, err);
+    if (cmd == "mkdir") return cmd_mkdir(args, state, err);
