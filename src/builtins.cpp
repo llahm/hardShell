@@ -248,3 +248,4 @@ int run_builtin(
             if (i > 1) out << ' ';
             out << args[i];
         }
+        out << "\n";
