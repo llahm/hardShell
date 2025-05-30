@@ -256,3 +256,4 @@ int run_builtin(
             out << kv.first << "=" << kv.second << "\n";
         }
         return 0;
+    }
