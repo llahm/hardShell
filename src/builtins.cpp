@@ -257,3 +257,4 @@ int run_builtin(
         }
         return 0;
     }
+    if (cmd == "export" || cmd == "set") {
