@@ -267,3 +267,4 @@ int run_builtin(
         return 0;
     }
     if (cmd == "unset") {
+        for (std::size_t i = 1; i < args.size(); ++i) state.env.erase(args[i]);
