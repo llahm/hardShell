@@ -264,3 +264,4 @@ int run_builtin(
                 state.env[args[i].substr(0, eq)] = args[i].substr(eq + 1);
             }
         }
+        return 0;
