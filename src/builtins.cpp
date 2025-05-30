@@ -255,3 +255,4 @@ int run_builtin(
         for (const auto& kv : state.env) {
             out << kv.first << "=" << kv.second << "\n";
         }
+        return 0;
