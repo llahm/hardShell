@@ -258,3 +258,4 @@ int run_builtin(
         return 0;
     }
     if (cmd == "export" || cmd == "set") {
+        for (std::size_t i = 1; i < args.size(); ++i) {
