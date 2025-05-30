@@ -254,3 +254,4 @@ int run_builtin(
     if (cmd == "env") {
         for (const auto& kv : state.env) {
             out << kv.first << "=" << kv.second << "\n";
+        }
