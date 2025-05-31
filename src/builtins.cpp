@@ -276,3 +276,4 @@ int run_builtin(
                 out << "alias " << kv.first << "='" << kv.second << "'\n";
             }
             return 0;
+        }
