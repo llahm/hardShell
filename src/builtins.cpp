@@ -275,3 +275,4 @@ int run_builtin(
             for (const auto& kv : state.aliases) {
                 out << "alias " << kv.first << "='" << kv.second << "'\n";
             }
+            return 0;
