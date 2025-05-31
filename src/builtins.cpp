@@ -271,3 +271,4 @@ int run_builtin(
         return 0;
     }
     if (cmd == "alias") {
+        if (args.size() == 1) {
