@@ -280,3 +280,4 @@ int run_builtin(
         for (std::size_t i = 1; i < args.size(); ++i) {
             auto eq = args[i].find('=');
             if (eq != std::string::npos) {
+                state.aliases[args[i].substr(0, eq)] = args[i].substr(eq + 1);
