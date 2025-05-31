@@ -279,3 +279,4 @@ int run_builtin(
         }
         for (std::size_t i = 1; i < args.size(); ++i) {
             auto eq = args[i].find('=');
+            if (eq != std::string::npos) {
