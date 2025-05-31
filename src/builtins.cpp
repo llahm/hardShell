@@ -282,3 +282,4 @@ int run_builtin(
             if (eq != std::string::npos) {
                 state.aliases[args[i].substr(0, eq)] = args[i].substr(eq + 1);
             }
+        }
