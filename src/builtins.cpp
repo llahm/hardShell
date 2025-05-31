@@ -286,3 +286,4 @@ int run_builtin(
         return 0;
     }
     if (cmd == "unalias") {
+        for (std::size_t i = 1; i < args.size(); ++i) state.aliases.erase(args[i]);
