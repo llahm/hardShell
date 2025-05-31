@@ -272,3 +272,4 @@ int run_builtin(
     }
     if (cmd == "alias") {
         if (args.size() == 1) {
+            for (const auto& kv : state.aliases) {
