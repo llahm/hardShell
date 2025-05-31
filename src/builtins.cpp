@@ -270,3 +270,4 @@ int run_builtin(
         for (std::size_t i = 1; i < args.size(); ++i) state.env.erase(args[i]);
         return 0;
     }
+    if (cmd == "alias") {
