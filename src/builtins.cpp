@@ -278,3 +278,4 @@ int run_builtin(
             return 0;
         }
         for (std::size_t i = 1; i < args.size(); ++i) {
+            auto eq = args[i].find('=');
