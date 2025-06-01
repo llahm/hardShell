@@ -294,3 +294,4 @@ int run_builtin(
         for (std::size_t i = 0; i < entries.size(); ++i) {
             out << std::setw(4) << (i + 1) << "  " << entries[i] << "\n";
         }
+        return 0;
