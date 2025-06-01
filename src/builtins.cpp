@@ -292,3 +292,4 @@ int run_builtin(
     if (cmd == "history") {
         const auto& entries = state.history.entries();
         for (std::size_t i = 0; i < entries.size(); ++i) {
+            out << std::setw(4) << (i + 1) << "  " << entries[i] << "\n";
