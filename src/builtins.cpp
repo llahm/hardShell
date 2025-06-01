@@ -290,3 +290,4 @@ int run_builtin(
         return 0;
     }
     if (cmd == "history") {
+        const auto& entries = state.history.entries();
