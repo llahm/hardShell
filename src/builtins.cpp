@@ -298,3 +298,4 @@ int run_builtin(
     }
     if (cmd == "which") return cmd_which(args, state, out);
     if (cmd == "clear") {
+        out << "\033[2J\033[H";
