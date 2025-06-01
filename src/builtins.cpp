@@ -296,3 +296,4 @@ int run_builtin(
         }
         return 0;
     }
+    if (cmd == "which") return cmd_which(args, state, out);
