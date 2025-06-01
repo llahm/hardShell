@@ -295,3 +295,4 @@ int run_builtin(
             out << std::setw(4) << (i + 1) << "  " << entries[i] << "\n";
         }
         return 0;
+    }
