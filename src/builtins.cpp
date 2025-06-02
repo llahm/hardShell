@@ -309,3 +309,5 @@ int run_builtin(
     }
     return 1;
 }
+
+} // namespace hsh
