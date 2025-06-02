@@ -303,3 +303,4 @@ int run_builtin(
     }
     if (cmd == "help") {
         out << "hardShell built-in commands:\n"
+            << "  cd, pwd, ls, dir, mkdir, rmdir, touch, rm, cp, mv, cat, echo\n"
