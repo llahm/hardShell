@@ -307,3 +307,4 @@ int run_builtin(
             << "  env, export, set, unset, alias, unalias, history, which, clear, help, exit\n";
         return 0;
     }
+    return 1;
