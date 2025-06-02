@@ -302,3 +302,4 @@ int run_builtin(
         return 0;
     }
     if (cmd == "help") {
+        out << "hardShell built-in commands:\n"
