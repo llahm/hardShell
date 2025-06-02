@@ -305,3 +305,4 @@ int run_builtin(
         out << "hardShell built-in commands:\n"
             << "  cd, pwd, ls, dir, mkdir, rmdir, touch, rm, cp, mv, cat, echo\n"
             << "  env, export, set, unset, alias, unalias, history, which, clear, help, exit\n";
+        return 0;
