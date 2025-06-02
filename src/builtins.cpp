@@ -301,3 +301,4 @@ int run_builtin(
         out << "\033[2J\033[H";
         return 0;
     }
+    if (cmd == "help") {
