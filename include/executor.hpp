@@ -4,3 +4,5 @@
 #include "parser.hpp"
 
 #include <string>
+
+namespace hsh {
