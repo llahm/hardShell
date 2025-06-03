@@ -6,3 +6,5 @@
 #include <string>
 
 namespace hsh {
+
+int execute_command(const Command& cmd, ShellState& state);
