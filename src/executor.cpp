@@ -9,3 +9,4 @@ namespace hsh {
 
 static std::string quote_arg(const std::string& s) {
     if (s.find_first_of(" \t\"") == std::string::npos) return s;
+    std::string out = "\"";
