@@ -19,3 +19,4 @@ static std::string quote_arg(const std::string& s) {
 }
 
 static std::vector<std::string> expand_alias(
+    const std::vector<std::string>& args,
