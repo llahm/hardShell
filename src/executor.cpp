@@ -15,3 +15,4 @@ static std::string quote_arg(const std::string& s) {
         else out.push_back(c);
     }
     out.push_back('"');
+    return out;
