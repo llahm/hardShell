@@ -21,3 +21,4 @@ static std::string quote_arg(const std::string& s) {
 static std::vector<std::string> expand_alias(
     const std::vector<std::string>& args,
     const ShellState& state) {
+    if (args.empty()) return args;
