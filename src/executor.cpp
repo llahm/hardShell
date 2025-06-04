@@ -22,3 +22,4 @@ static std::vector<std::string> expand_alias(
     const std::vector<std::string>& args,
     const ShellState& state) {
     if (args.empty()) return args;
+    auto it = state.aliases.find(args[0]);
