@@ -16,3 +16,4 @@ static std::string quote_arg(const std::string& s) {
     }
     out.push_back('"');
     return out;
+}
