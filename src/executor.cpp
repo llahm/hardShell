@@ -13,3 +13,4 @@ static std::string quote_arg(const std::string& s) {
     for (char c : s) {
         if (c == '"') out += "\\\"";
         else out.push_back(c);
+    }
