@@ -25,3 +25,4 @@ static std::vector<std::string> expand_alias(
     auto it = state.aliases.find(args[0]);
     if (it == state.aliases.end()) return args;
     auto expanded = tokenize(it->second);
+    expanded.insert(expanded.end(), args.begin() + 1, args.end());
