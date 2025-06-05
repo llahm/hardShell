@@ -36,3 +36,4 @@ int execute_command(const Command& cmd, ShellState& state) {
     if (is_builtin(args[0])) {
         if (!cmd.output_file.empty()) {
             std::ios::openmode mode = cmd.append_output ? std::ios::app : std::ios::trunc;
+            std::ofstream fout(cmd.output_file, mode);
