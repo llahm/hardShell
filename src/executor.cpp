@@ -42,3 +42,4 @@ int execute_command(const Command& cmd, ShellState& state) {
                 return 1;
             }
             return run_builtin(args, state, fout, std::cerr);
+        }
