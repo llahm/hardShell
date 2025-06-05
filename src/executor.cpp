@@ -39,3 +39,4 @@ int execute_command(const Command& cmd, ShellState& state) {
             std::ofstream fout(cmd.output_file, mode);
             if (!fout) {
                 std::cerr << "hardShell: cannot open output file: " << cmd.output_file << "\n";
+                return 1;
