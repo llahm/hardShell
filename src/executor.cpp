@@ -34,3 +34,4 @@ int execute_command(const Command& cmd, ShellState& state) {
     auto args = expand_alias(cmd.args, state);
 
     if (is_builtin(args[0])) {
+        if (!cmd.output_file.empty()) {
