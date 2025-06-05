@@ -30,3 +30,4 @@ static std::vector<std::string> expand_alias(
 }
 
 int execute_command(const Command& cmd, ShellState& state) {
+    if (cmd.args.empty()) return 0;
