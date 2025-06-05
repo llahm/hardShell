@@ -41,3 +41,4 @@ int execute_command(const Command& cmd, ShellState& state) {
                 std::cerr << "hardShell: cannot open output file: " << cmd.output_file << "\n";
                 return 1;
             }
+            return run_builtin(args, state, fout, std::cerr);
