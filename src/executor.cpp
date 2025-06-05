@@ -28,3 +28,5 @@ static std::vector<std::string> expand_alias(
     expanded.insert(expanded.end(), args.begin() + 1, args.end());
     return expanded;
 }
+
+int execute_command(const Command& cmd, ShellState& state) {
