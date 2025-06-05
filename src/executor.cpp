@@ -38,3 +38,4 @@ int execute_command(const Command& cmd, ShellState& state) {
             std::ios::openmode mode = cmd.append_output ? std::ios::app : std::ios::trunc;
             std::ofstream fout(cmd.output_file, mode);
             if (!fout) {
+                std::cerr << "hardShell: cannot open output file: " << cmd.output_file << "\n";
