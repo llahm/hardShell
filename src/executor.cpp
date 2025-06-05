@@ -27,3 +27,4 @@ static std::vector<std::string> expand_alias(
     auto expanded = tokenize(it->second);
     expanded.insert(expanded.end(), args.begin() + 1, args.end());
     return expanded;
+}
