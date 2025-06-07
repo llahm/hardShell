@@ -57,3 +57,5 @@ int execute_command(const Command& cmd, ShellState& state) {
     }
     return std::system(os.str().c_str());
 }
+
+int execute_line(const std::string& line, ShellState& state) {
