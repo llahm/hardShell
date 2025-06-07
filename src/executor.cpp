@@ -47,3 +47,4 @@ int execute_command(const Command& cmd, ShellState& state) {
     }
 
     std::ostringstream os;
+    for (std::size_t i = 0; i < args.size(); ++i) {
