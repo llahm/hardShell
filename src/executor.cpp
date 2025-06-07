@@ -45,3 +45,5 @@ int execute_command(const Command& cmd, ShellState& state) {
         }
         return run_builtin(args, state, std::cout, std::cerr);
     }
+
+    std::ostringstream os;
