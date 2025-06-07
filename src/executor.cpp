@@ -55,3 +55,4 @@ int execute_command(const Command& cmd, ShellState& state) {
     if (!cmd.output_file.empty()) {
         os << (cmd.append_output ? " >> " : " > ") << quote_arg(cmd.output_file);
     }
+    return std::system(os.str().c_str());
