@@ -51,3 +51,4 @@ int execute_command(const Command& cmd, ShellState& state) {
         if (i > 0) os << ' ';
         os << quote_arg(args[i]);
     }
+    if (!cmd.input_file.empty()) os << " < " << quote_arg(cmd.input_file);
