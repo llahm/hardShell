@@ -59,3 +59,4 @@ int execute_command(const Command& cmd, ShellState& state) {
 }
 
 int execute_line(const std::string& line, ShellState& state) {
+    std::vector<Command> cmds;
