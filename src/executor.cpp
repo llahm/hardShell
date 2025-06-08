@@ -73,3 +73,4 @@ int execute_line(const std::string& line, ShellState& state) {
         status = execute_command(cmd, state);
         state.last_status = status;
         if (!state.running) break;
+        if (cmd.next_op == ChainOp::AndIf && status != 0) break;
