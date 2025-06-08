@@ -63,3 +63,4 @@ int execute_line(const std::string& line, ShellState& state) {
     try {
         cmds = parse_line(line, state.env);
     } catch (const std::exception& ex) {
+        std::cerr << "parse error: " << ex.what() << "\n";
