@@ -67,3 +67,5 @@ int execute_line(const std::string& line, ShellState& state) {
         state.last_status = 2;
         return 2;
     }
+
+    int status = 0;
