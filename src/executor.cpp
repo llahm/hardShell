@@ -66,3 +66,4 @@ int execute_line(const std::string& line, ShellState& state) {
         std::cerr << "parse error: " << ex.what() << "\n";
         state.last_status = 2;
         return 2;
+    }
