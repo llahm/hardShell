@@ -69,3 +69,4 @@ int execute_line(const std::string& line, ShellState& state) {
     }
 
     int status = 0;
+    for (const auto& cmd : cmds) {
