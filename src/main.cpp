@@ -13,3 +13,4 @@ int main() {
     std::string line;
     while (state.running) {
         std::cout << "hardShell:" << state.cwd.filename().string() << "> ";
+        if (!std::getline(std::cin, line)) {
