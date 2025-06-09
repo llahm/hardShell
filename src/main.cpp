@@ -4,3 +4,4 @@
 #include <string>
 
 int main() {
+    hsh::ShellState state;
