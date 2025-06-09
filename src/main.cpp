@@ -5,3 +5,4 @@
 
 int main() {
     hsh::ShellState state;
+    const std::string history_path = ".hardshell_history";
