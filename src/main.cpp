@@ -9,3 +9,5 @@ int main() {
     state.history.load_from_file(history_path);
 
     std::cout << "hardShell v" << state.env["VERSION"] << " — type 'help' for commands, 'exit' to quit.\n";
+
+    std::string line;
