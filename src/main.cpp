@@ -6,3 +6,4 @@
 int main() {
     hsh::ShellState state;
     const std::string history_path = ".hardshell_history";
+    state.history.load_from_file(history_path);
