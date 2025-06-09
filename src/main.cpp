@@ -11,3 +11,4 @@ int main() {
     std::cout << "hardShell v" << state.env["VERSION"] << " — type 'help' for commands, 'exit' to quit.\n";
 
     std::string line;
+    while (state.running) {
