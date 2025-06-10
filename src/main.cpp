@@ -19,3 +19,4 @@ int main() {
         }
         if (line.find_first_not_of(" \t\r\n") == std::string::npos) {
             continue;
+        }
