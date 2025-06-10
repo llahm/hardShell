@@ -16,3 +16,4 @@ int main() {
         if (!std::getline(std::cin, line)) {
             std::cout << "\n";
             break;
+        }
