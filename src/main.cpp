@@ -23,3 +23,5 @@ int main() {
         state.history.add(line);
         hsh::execute_line(line, state);
     }
+
+    state.history.save_to_file(history_path);
