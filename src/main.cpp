@@ -15,3 +15,4 @@ int main() {
         std::cout << "hardShell:" << state.cwd.filename().string() << "> ";
         if (!std::getline(std::cin, line)) {
             std::cout << "\n";
+            break;
