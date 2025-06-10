@@ -21,3 +21,4 @@ int main() {
             continue;
         }
         state.history.add(line);
+        hsh::execute_line(line, state);
