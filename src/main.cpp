@@ -25,3 +25,4 @@ int main() {
     }
 
     state.history.save_to_file(history_path);
+    return state.last_status;
