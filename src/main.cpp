@@ -17,3 +17,4 @@ int main() {
             std::cout << "\n";
             break;
         }
+        if (line.find_first_not_of(" \t\r\n") == std::string::npos) {
