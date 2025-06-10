@@ -5,3 +5,5 @@
 
 int main() {
     std::unordered_map<std::string, std::string> env{{"USER", "daniel"}, {"PORT", "8080"}};
+
+    auto toks = hsh::tokenize("echo \"hello world\" 'a b' > out.txt && pwd");
