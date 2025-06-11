@@ -21,3 +21,4 @@ int main() {
     auto cmds = hsh::parse_line("echo $USER >> log.txt; ls", env);
     assert(cmds.size() == 2);
     assert(cmds[0].args[1] == "daniel");
+    assert(cmds[0].output_file == "log.txt");
