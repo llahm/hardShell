@@ -9,3 +9,4 @@ int main() {
     auto toks = hsh::tokenize("echo \"hello world\" 'a b' > out.txt && pwd");
     assert(toks.size() == 7);
     assert(toks[0] == "echo");
+    assert(toks[1] == "hello world");
