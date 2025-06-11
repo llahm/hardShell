@@ -10,3 +10,4 @@ int main() {
     assert(toks.size() == 7);
     assert(toks[0] == "echo");
     assert(toks[1] == "hello world");
+    assert(toks[2] == "a b");
