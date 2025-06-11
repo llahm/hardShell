@@ -26,3 +26,4 @@ int main() {
     assert(cmds[0].next_op == hsh::ChainOp::Sequence);
 
     std::cout << "All parser tests passed.\n";
+    return 0;
