@@ -11,3 +11,4 @@ int main() {
     assert(toks[0] == "echo");
     assert(toks[1] == "hello world");
     assert(toks[2] == "a b");
+    assert(toks[3] == ">");
