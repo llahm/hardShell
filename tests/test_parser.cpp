@@ -15,3 +15,5 @@ int main() {
     assert(toks[4] == "out.txt");
     assert(toks[5] == "&&");
     assert(toks[6] == "pwd");
+
+    assert(hsh::expand_vars("hi_$USER:${PORT}", env) == "hi_daniel:8080");
