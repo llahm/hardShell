@@ -19,3 +19,4 @@ int main() {
     assert(hsh::expand_vars("hi_$USER:${PORT}", env) == "hi_daniel:8080");
 
     auto cmds = hsh::parse_line("echo $USER >> log.txt; ls", env);
+    assert(cmds.size() == 2);
