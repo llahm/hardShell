@@ -14,3 +14,4 @@ int main() {
     assert(toks[3] == ">");
     assert(toks[4] == "out.txt");
     assert(toks[5] == "&&");
+    assert(toks[6] == "pwd");
