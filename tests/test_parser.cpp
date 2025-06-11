@@ -23,3 +23,4 @@ int main() {
     assert(cmds[0].args[1] == "daniel");
     assert(cmds[0].output_file == "log.txt");
     assert(cmds[0].append_output);
+    assert(cmds[0].next_op == hsh::ChainOp::Sequence);
