@@ -8,3 +8,4 @@
 namespace fs = std::filesystem;
 
 int main() {
+    hsh::ShellState state;
