@@ -10,3 +10,4 @@ namespace fs = std::filesystem;
 int main() {
     hsh::ShellState state;
     std::ostringstream out;
+    std::ostringstream err;
