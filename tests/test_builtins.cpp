@@ -11,3 +11,5 @@ int main() {
     hsh::ShellState state;
     std::ostringstream out;
     std::ostringstream err;
+
+    assert(hsh::run_builtin({"echo", "hello", "world"}, state, out, err) == 0);
