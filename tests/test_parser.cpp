@@ -27,3 +27,4 @@ int main() {
 
     std::cout << "All parser tests passed.\n";
     return 0;
+}
