@@ -14,3 +14,5 @@ int main() {
 
     assert(hsh::run_builtin({"echo", "hello", "world"}, state, out, err) == 0);
     assert(out.str() == "hello world\n");
+
+    out.str("");
