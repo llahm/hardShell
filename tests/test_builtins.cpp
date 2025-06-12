@@ -13,3 +13,4 @@ int main() {
     std::ostringstream err;
 
     assert(hsh::run_builtin({"echo", "hello", "world"}, state, out, err) == 0);
+    assert(out.str() == "hello world\n");
