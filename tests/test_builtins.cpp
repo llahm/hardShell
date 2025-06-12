@@ -21,3 +21,5 @@ int main() {
 
     assert(hsh::run_builtin({"alias", "ll=ls -a"}, state, out, err) == 0);
     assert(state.aliases["ll"] == "ls -a");
+
+    fs::path tmp = fs::temp_directory_path() / "hardshell_test_dir";
