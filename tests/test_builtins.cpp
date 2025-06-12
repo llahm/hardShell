@@ -16,3 +16,4 @@ int main() {
     assert(out.str() == "hello world\n");
 
     out.str("");
+    assert(hsh::run_builtin({"export", "FOO=bar"}, state, out, err) == 0);
