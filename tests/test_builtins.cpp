@@ -18,3 +18,5 @@ int main() {
     out.str("");
     assert(hsh::run_builtin({"export", "FOO=bar"}, state, out, err) == 0);
     assert(state.env["FOO"] == "bar");
+
+    assert(hsh::run_builtin({"alias", "ll=ls -a"}, state, out, err) == 0);
