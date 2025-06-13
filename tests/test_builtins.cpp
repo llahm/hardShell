@@ -24,3 +24,4 @@ int main() {
 
     fs::path tmp = fs::temp_directory_path() / "hardshell_test_dir";
     fs::remove_all(tmp);
+    assert(hsh::run_builtin({"mkdir", tmp.string()}, state, out, err) == 0);
