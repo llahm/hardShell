@@ -33,3 +33,4 @@ int main() {
 
     std::cout << "All builtins tests passed.\n";
     return 0;
+}
