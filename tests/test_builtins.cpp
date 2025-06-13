@@ -32,3 +32,4 @@ int main() {
     assert(!fs::exists(tmp));
 
     std::cout << "All builtins tests passed.\n";
+    return 0;
