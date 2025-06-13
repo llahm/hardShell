@@ -28,3 +28,4 @@ int main() {
     assert(fs::exists(tmp));
     assert(hsh::run_builtin({"touch", (tmp / "a.txt").string()}, state, out, err) == 0);
     assert(fs::exists(tmp / "a.txt"));
+    assert(hsh::run_builtin({"rm", "-r", tmp.string()}, state, out, err) == 0);
