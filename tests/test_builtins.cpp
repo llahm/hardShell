@@ -23,3 +23,4 @@ int main() {
     assert(state.aliases["ll"] == "ls -a");
 
     fs::path tmp = fs::temp_directory_path() / "hardshell_test_dir";
+    fs::remove_all(tmp);
