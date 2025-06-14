@@ -16,3 +16,4 @@ int main() {
     hist.add("ls -a");
     hist.add("cd src");
     hist.add("echo hi");
+    assert(hist.entries().size() == 3);
