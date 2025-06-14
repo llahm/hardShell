@@ -10,3 +10,4 @@ int main() {
     hsh::History hist(3);
     hist.add("");
     hist.add("pwd");
+    hist.add("pwd");
