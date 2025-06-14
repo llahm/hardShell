@@ -23,3 +23,4 @@ int main() {
     assert(hits.size() == 1 && hits[0] == "cd src");
 
     fs::path tmp = fs::temp_directory_path() / "hardshell_hist_test.txt";
+    assert(hist.save_to_file(tmp.string()));
