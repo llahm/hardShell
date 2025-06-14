@@ -20,3 +20,4 @@ int main() {
     assert(hist.entries()[0] == "ls -a");
 
     auto hits = hist.search("cd");
+    assert(hits.size() == 1 && hits[0] == "cd src");
