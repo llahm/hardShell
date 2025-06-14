@@ -14,3 +14,4 @@ int main() {
     assert(hist.entries().size() == 1);
 
     hist.add("ls -a");
+    hist.add("cd src");
