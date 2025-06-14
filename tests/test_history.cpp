@@ -11,3 +11,4 @@ int main() {
     hist.add("");
     hist.add("pwd");
     hist.add("pwd");
+    assert(hist.entries().size() == 1);
