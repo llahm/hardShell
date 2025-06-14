@@ -18,3 +18,5 @@ int main() {
     hist.add("echo hi");
     assert(hist.entries().size() == 3);
     assert(hist.entries()[0] == "ls -a");
+
+    auto hits = hist.search("cd");
