@@ -7,3 +7,4 @@
 namespace fs = std::filesystem;
 
 int main() {
+    hsh::History hist(3);
