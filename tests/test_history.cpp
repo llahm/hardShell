@@ -29,3 +29,5 @@ int main() {
     assert(loaded.load_from_file(tmp.string()));
     assert(loaded.entries() == hist.entries());
     fs::remove(tmp);
+
+    std::cout << "All history tests passed.\n";
