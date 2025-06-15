@@ -5,3 +5,5 @@
 #include <fstream>
 #include <iostream>
 #include <string>
+
+namespace fs = std::filesystem;
