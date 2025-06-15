@@ -27,3 +27,4 @@ int main() {
 
     hsh::History loaded(10);
     assert(loaded.load_from_file(tmp.string()));
+    assert(loaded.entries() == hist.entries());
