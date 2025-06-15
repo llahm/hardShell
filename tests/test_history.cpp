@@ -26,3 +26,4 @@ int main() {
     assert(hist.save_to_file(tmp.string()));
 
     hsh::History loaded(10);
+    assert(loaded.load_from_file(tmp.string()));
