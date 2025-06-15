@@ -31,3 +31,4 @@ int main() {
     fs::remove(tmp);
 
     std::cout << "All history tests passed.\n";
+    return 0;
