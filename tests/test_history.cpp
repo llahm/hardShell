@@ -32,3 +32,4 @@ int main() {
 
     std::cout << "All history tests passed.\n";
     return 0;
+}
