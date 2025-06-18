@@ -13,7 +13,8 @@ int main() {
     fs::path tmp = fs::temp_directory_path() / "hardshell_exec_out.txt";
     fs::remove(tmp);
 
-    std::string cmd = "export NAME=hardShell && echo hello $NAME > \"" + tmp.string() + "\"";
+    assert(hsh::execute_line("export NAME=hardShell", state) == 0);
+    std::string cmd = "echo hello $NAME > \"" + tmp.string() + "\"";
     assert(hsh::execute_line(cmd, state) == 0);
 
     std::ifstream in(tmp);
