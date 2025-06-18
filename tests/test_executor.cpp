@@ -17,3 +17,4 @@ int main() {
     assert(hsh::execute_line(cmd, state) == 0);
 
     std::ifstream in(tmp);
+    std::string line;
