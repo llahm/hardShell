@@ -15,3 +15,5 @@ int main() {
 
     std::string cmd = "export NAME=hardShell && echo hello $NAME > \"" + tmp.string() + "\"";
     assert(hsh::execute_line(cmd, state) == 0);
+
+    std::ifstream in(tmp);
