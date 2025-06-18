@@ -34,3 +34,4 @@ int main() {
     fs::remove(tmp);
 
     std::cout << "All executor tests passed.\n";
+    return 0;
