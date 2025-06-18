@@ -12,3 +12,5 @@ int main() {
     hsh::ShellState state;
     fs::path tmp = fs::temp_directory_path() / "hardshell_exec_out.txt";
     fs::remove(tmp);
+
+    std::string cmd = "export NAME=hardShell && echo hello $NAME > \"" + tmp.string() + "\"";
