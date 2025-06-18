@@ -20,3 +20,4 @@ int main() {
     std::string line;
     std::getline(in, line);
     in.close();
+    assert(line == "hello hardShell");
