@@ -26,3 +26,4 @@ int main() {
     assert(hsh::execute_line(append_cmd, state) == 0);
 
     std::ifstream in2(tmp);
+    std::string l1, l2;
