@@ -21,3 +21,5 @@ int main() {
     std::getline(in, line);
     in.close();
     assert(line == "hello hardShell");
+
+    std::string append_cmd = "echo line2 >> \"" + tmp.string() + "\"";
