@@ -19,3 +19,4 @@ int main() {
     std::ifstream in(tmp);
     std::string line;
     std::getline(in, line);
+    in.close();
