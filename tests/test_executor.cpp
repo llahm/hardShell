@@ -32,3 +32,5 @@ int main() {
     in2.close();
     assert(l1 == "hello hardShell" && l2 == "line2");
     fs::remove(tmp);
+
+    std::cout << "All executor tests passed.\n";
