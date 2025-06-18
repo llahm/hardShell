@@ -28,3 +28,4 @@ int main() {
     std::ifstream in2(tmp);
     std::string l1, l2;
     std::getline(in2, l1);
+    std::getline(in2, l2);
