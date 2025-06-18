@@ -29,3 +29,4 @@ int main() {
     std::string l1, l2;
     std::getline(in2, l1);
     std::getline(in2, l2);
+    in2.close();
