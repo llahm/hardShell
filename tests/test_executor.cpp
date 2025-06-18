@@ -23,3 +23,4 @@ int main() {
     assert(line == "hello hardShell");
 
     std::string append_cmd = "echo line2 >> \"" + tmp.string() + "\"";
+    assert(hsh::execute_line(append_cmd, state) == 0);
